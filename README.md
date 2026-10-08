@@ -149,11 +149,14 @@ See [CHANGELOG.md](CHANGELOG.md) for the full version history.
 
 ## License
 
-The launcher scripts and guide files in this repo are released under the [MIT License](LICENSES/LLAMA_CPP_LICENSE.txt).
+The launcher scripts and guide files in this repo are released under the [MIT License](LICENSE). You can use, copy, change, share and sell them, as long as you keep the copyright and license notice.
 
-The AI model (Qwen3.5-4B) is licensed under [Apache 2.0](LICENSES/MODEL%20LICENSES/QWEN_LICENSE.txt).
+That license covers our files only. The parts that run on the drive keep their own licenses:
 
-llama.cpp is licensed under MIT by ggml-org.
+- **llama.cpp** (the AI engine) is licensed under the [MIT License](https://github.com/ggml-org/llama.cpp/blob/master/LICENSE) by the ggml authors.
+- **The AI model** (Qwen3.5-4B) is licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) by the Qwen team. The exact version we use is linked in the Tech Stack table above.
+
+Every facts. drive also carries copies of these licenses in its `LICENSES` folder.
 
 ---
 
