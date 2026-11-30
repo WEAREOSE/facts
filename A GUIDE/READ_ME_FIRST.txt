@@ -147,6 +147,20 @@ open-source software does not imply any additional warranty
 or liability on the part of Open Source Everything. Original
 license texts are included on this drive.
 
+MICROSOFT RUNTIME FILES (WINDOWS):
+The Windows folder on this drive includes Microsoft runtime
+files (vcruntime140.dll, vcruntime140_1.dll, msvcp140.dll and
+libomp140.x86_64.dll), redistributed under license from
+Microsoft Corporation. By using this product you agree not to
+remove or alter any notice in those files, not to reverse
+engineer, decompile or disassemble them except where
+applicable law expressly allows it, and to use them only as
+part of this product. Microsoft provides those files "as is",
+without warranty of any kind, and Microsoft is not liable for
+any damages arising from their use. Microsoft and Visual C++
+are trademarks of Microsoft Corporation. This product is not
+made, sponsored or endorsed by Microsoft.
+
 ================================================================
   1. QUICK START GUIDE
 ================================================================
